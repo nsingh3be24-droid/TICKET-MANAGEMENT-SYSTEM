@@ -1,0 +1,82 @@
+.ticket-detail-card {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  margin-bottom: 24px;
+}
+.ticket-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.ticket-detail-header h1 {
+  margin: 0;
+}
+.ticket-detail-header .badge {
+  background-color: #2563eb;
+}
+.ticket-detail-desc {
+  color: #374151;
+  line-height: 1.6;
+  margin: 16px 0;
+}
+.ticket-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 0.88rem;
+  color: #4b5563;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 14px;
+}
+.status-changer {
+  margin-top: 16px;
+}
+.status-changer select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+.comments-section {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+.comments-list {
+  margin: 16px 0;
+}
+.comment-item {
+  border-bottom: 1px solid #f3f4f6;
+  padding: 12px 0;
+}
+.comment-author {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.comment-author em {
+  color: #9ca3af;
+  font-weight: 400;
+}
+.comment-message {
+  margin: 4px 0;
+  color: #374151;
+}
+.comment-time {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.comment-form textarea {
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-family: inherit;
+  resize: vertical;
+}
